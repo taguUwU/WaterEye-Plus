@@ -1,0 +1,28 @@
+{
+  "network": {"host": "0.0.0.0", "port": 8002},
+  "anchors": {
+    "A1": [0.0, 0.0, 0.0],
+    "A2": [-1.5, 0.3, 0.0],
+    "A3": [1.5, 0.3, 0.0]
+  },
+  "positioning": {"mode": "2d", "fixed_z_m": 0.0},
+
+  "geo": {
+    "origin_lat": null,
+    "origin_lng": null,
+    "bearing_deg": null,
+    "y_is_left_of_x": true
+  },
+  "boat": {
+    "enabled": true,
+    "host": "255.255.255.255",
+    "port": 8010
+  },
+  "filter": {
+    "max_speed_mps": 2.0,
+    "jump_margin_m": 1.5,
+    "max_rejects": 5,
+    "new_weight": 0.6,
+    "min_y_m": null
+  }
+}

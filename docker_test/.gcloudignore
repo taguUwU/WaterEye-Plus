@@ -1,0 +1,7 @@
+# 部署到 Cloud Run 時不要上傳的檔案
+# Firebase 服務帳戶金鑰：線上用 Secret Manager 注入，絕對不能打包進映像檔
+*firebase-adminsdk*.json
+__pycache__/
+*.pyc
+.gcloudignore
+.dockerignore

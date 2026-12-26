@@ -1,0 +1,29 @@
+# ===== WaterEye+ 專題：這些檔案「不要」上傳到 GitHub =====
+
+# ---- 金鑰、密碼（最重要，絕對不能上傳）----
+*firebase-adminsdk*.json
+.env
+.env.*
+*.pem
+*.key
+
+# ---- 套件資料夾（很大，而且可以用 npm install / pip install 重新裝回來）----
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- 備份、壓縮檔（重複的東西，不用上傳）----
+NewWaterModel.zip
+*.zip
+*.before_*
+
+# ---- 編輯器、系統自動產生的檔案 ----
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Claude 產生的舊版本備份（想上傳的話，刪掉下面這行即可）----
+Claude outputs/
