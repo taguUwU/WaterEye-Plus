@@ -25,5 +25,5 @@ NewWaterModel.zip
 Thumbs.db
 desktop.ini
 
-# ---- Claude 產生的舊版本備份（想上傳的話，刪掉下面這行即可）----
-Claude outputs/
+# ---- Claude outputs 裡的舊版馬達程式備份（工具程式、訓練程式、驗證報告會上傳）----
+Claude outputs/BoatMotorControl*.ino

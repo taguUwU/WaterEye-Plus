@@ -48,3 +48,58 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+---
+
+# 中文版
+
+這是一個用 [`create-expo-app`](https://www.npmjs.com/package/create-expo-app) 建立的 [Expo](https://expo.dev) 專案。
+
+## 開始使用
+
+1. 安裝套件
+
+   ```bash
+   npm install
+   ```
+
+2. 啟動 App
+
+   ```bash
+   npx expo start
+   ```
+
+啟動後，終端機會列出幾種開啟 App 的方式：
+
+- [Development build（開發版建置）](https://docs.expo.dev/develop/development-builds/introduction/)
+- [Android 模擬器](https://docs.expo.dev/workflow/android-studio-emulator/)
+- [iOS 模擬器](https://docs.expo.dev/workflow/ios-simulator/)
+- [Expo Go](https://expo.dev/go)：用來試做 Expo App 的簡易環境，功能有限制
+
+修改 **app** 資料夾裡的檔案就可以開始開發。本專案使用[以檔案為基礎的路由（file-based routing）](https://docs.expo.dev/router/introduction)，每個檔案就是一個畫面。
+
+## 重新建立空白專案
+
+準備好之後，執行：
+
+```bash
+npm run reset-project
+```
+
+這個指令會把範例程式碼移到 **app-example** 資料夾，並建立一個空白的 **app** 資料夾讓你從頭開始開發。
+
+> ⚠️ 注意：本專案的 **app** 資料夾已經是 WaterEye+ 的正式程式，**不要執行這個指令**，否則所有畫面都會被移走。
+
+## 了解更多
+
+想進一步了解如何用 Expo 開發，可以參考：
+
+- [Expo 官方文件](https://docs.expo.dev/)：從基礎開始學，或透過[教學指南](https://docs.expo.dev/guides)深入進階主題。
+- [Expo 入門教學](https://docs.expo.dev/tutorial/introduction/)：一步一步跟著做，完成一個能在 Android、iOS 和網頁上執行的專案。
+
+## 加入社群
+
+加入正在開發跨平台 App 的開發者社群：
+
+- [Expo 的 GitHub](https://github.com/expo/expo)：查看 Expo 的開源程式碼並參與貢獻。
+- [Discord 社群](https://chat.expo.dev)：和其他 Expo 使用者聊天、發問。
